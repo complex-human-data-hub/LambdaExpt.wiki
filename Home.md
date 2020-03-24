@@ -7,6 +7,22 @@ To get started download the code from github. You can download the code as a zip
 Or install the **git** program ([instructions here](https://www.atlassian.com/git/tutorials/install-git)) and use it to download the LambdaExpt code:
 https://github.com/complex-human-data-hub/LambdaExpt.git
 
+## Get the code runnning of your system
+To get the code running on your system will vary slight between different operating systems (Windows, Mac, Linux). In general these are the steps that you will need to follow:
+1. In the LambdaExpt directory (folder) you will need to install a Python3 virtual environment:
+
+`python3 -m venv venv`
+
+2. Next you need to activate the virtual environment.
+
+On Windows:
+
+`venv\Scripts\activate.bat`
+
+On Mac or Linux:
+
+`source venv/bin/activate`
+
 
 
 
