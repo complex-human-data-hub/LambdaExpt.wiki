@@ -9,9 +9,14 @@ https://github.com/complex-human-data-hub/LambdaExpt.git
 
 ## Get the code runnning of your system
 To get the code running on your system will vary slight between different operating systems (Windows, Mac, Linux). In general these are the steps that you will need to follow:
+
 1. In the LambdaExpt directory (folder) you will need to install a Python3 virtual environment:
 
 `python3 -m venv venv`
+
+NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
+
+A virtual environment is just a copy of the Python 3 program and the files need to run it, that live a directory that you specify, in this case LambdaExpt/venv. Using a Python3 virtual environment means that we do not mess with your operating systems version of python (that other programs use too).  
 
 2. Next you need to activate the virtual environment.
 
@@ -22,6 +27,16 @@ On Windows:
 On Mac or Linux:
 
 `source venv/bin/activate`
+
+
+3. Install the extra python requirements (supporting code) that LambdaExpt needs. You can do this easily with pip. You should be in the LambdaExpt directory and have activated the python3 virtual environment (step 2 above). Then use pip to install the extra requirements:
+
+`pip install -r requirements.txt` 
+
+  
+
+
+
 
 
 
