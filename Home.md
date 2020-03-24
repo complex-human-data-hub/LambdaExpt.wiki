@@ -50,7 +50,7 @@ To run the demo (or any other experiment) locally do the following:
 
 3. You should now be able to access you experiment using the browser on this URL:
 
-    [http://localhost:5000](http://localhost:5000)
+    [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
 
 
 
