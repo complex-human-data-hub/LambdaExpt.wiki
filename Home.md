@@ -12,7 +12,7 @@ To get the code running on your system will vary slight between different operat
 
 1. In the LambdaExpt directory (folder) you will need to install a Python3 virtual environment:
 
-`python3 -m venv venv`
+    `python3 -m venv venv`
 
 NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
 
@@ -20,18 +20,18 @@ A virtual environment is just a copy of the Python 3 program and the files need 
 
 2. Next you need to activate the virtual environment.
 
-On Windows:
+    On Windows:
 
-`venv\Scripts\activate.bat`
+        `venv\Scripts\activate.bat`
 
-On Mac or Linux:
+    On Mac or Linux:
 
-`source venv/bin/activate`
+        `source venv/bin/activate`
 
 
 3. Install the extra python requirements (supporting code) that LambdaExpt needs. You can do this easily with pip. You should be in the LambdaExpt directory and have activated the python3 virtual environment (step 2 above). Then use pip to install the extra requirements:
 
-`pip install -r requirements.txt` 
+    `pip install -r requirements.txt` 
 
   
 
