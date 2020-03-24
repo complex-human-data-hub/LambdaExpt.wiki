@@ -14,7 +14,7 @@ To get the code running on your system will vary slight between different operat
 
     `python3 -m venv venv`
 
-NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
+> NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
 
 A virtual environment is just a copy of the Python 3 program and the files need to run it, that live a directory that you specify, in this case LambdaExpt/venv. Using a Python3 virtual environment means that we do not mess with your operating systems version of python (that other programs use too).  
 
