@@ -34,8 +34,9 @@ A virtual environment is just a copy of the Python 3 program and the files need 
     `pip install -r requirements.txt` 
 
   
+## Running an experiment on your computer
 
-
+When creating a LambdaExpt you can run it locally on your computer. This is means you can get things setup and running the way you want them to before publishing it online for the world to see.
 
 
 
