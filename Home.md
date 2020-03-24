@@ -29,7 +29,7 @@ A virtual environment is just a copy of the Python 3 program and the files need 
         `source venv/bin/activate`
 
 
-3. Install the extra python requirements (supporting code) that LambdaExpt needs. You can do this easily with pip. You should be in the LambdaExpt directory and have activated the python3 virtual environment (step 2 above). Then use pip to install the extra requirements:
+3. Install the extra python requirements (supporting code) that LambdaExpt needs. You can do this easily with Python's **pip** package installer. You should be in the LambdaExpt directory and have activated the python3 virtual environment (step 2 above). Then use **pip** to install the extra requirements:
 
     `pip install -r requirements.txt` 
 
