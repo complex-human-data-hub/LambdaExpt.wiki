@@ -3,7 +3,7 @@ LambdaExpt is a framework for running Psychology Experiments on Amazon Web Servi
 To get started download the code from github. You can download the code as a zip file:
 [https://github.com/complex-human-data-hub/LambdaExpt/archive/master.zip](https://github.com/complex-human-data-hub/LambdaExpt/archive/master.zip)
 
-or install the **git** program ([instructions here]([instructions here]([https://www.atlassian.com/git/tutorials/install-git](instructions here)))) and use it to download the LambdaExpt code:
+or install the **git** program ([instructions here](https://www.atlassian.com/git/tutorials/install-git)) and use it to download the LambdaExpt code:
 https://github.com/complex-human-data-hub/LambdaExpt.git
 
 
