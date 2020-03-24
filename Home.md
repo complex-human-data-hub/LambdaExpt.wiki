@@ -12,7 +12,11 @@ To get the code running on your system will vary slight between different operat
 
 1. In the LambdaExpt directory (folder) you will need to install a Python3 virtual environment:
 
-    `python3 -m venv venv`
+    On Windows:
+        `py -3 -m venv`
+
+    On Mac or Linux:
+        `python3 -m venv venv`
 
 > NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
 
