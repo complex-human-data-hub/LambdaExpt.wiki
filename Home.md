@@ -38,6 +38,17 @@ A virtual environment is just a copy of the Python 3 program and the files need 
 
 When creating a LambdaExpt you can run it locally on your computer. This is means you can get things setup and running the way you want them to before publishing it online for the world to see.
 
+LambdaExpt comes with a demo experiment loaded already. So, you should be able to run that straight away. 
+
+To run the demo (or any other experiment) locally do the following:
+
+1. Make sure your Python3 virtual environment is active (as described above)
+
+2. Issue the following command to run the experiment locally:
+    `FLASK_APP=experiment.py flask run`
+
+3. You should now be able to access you experiment using the browser on this URL:
+    [http://localhost:5000](http://localhost:5000)
 
 
 
