@@ -45,9 +45,11 @@ To run the demo (or any other experiment) locally do the following:
 1. Make sure your Python3 virtual environment is active (as described above)
 
 2. Issue the following command to run the experiment locally:
+
     `FLASK_APP=experiment.py flask run`
 
 3. You should now be able to access you experiment using the browser on this URL:
+
     [http://localhost:5000](http://localhost:5000)
 
 
