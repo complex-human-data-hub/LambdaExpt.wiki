@@ -70,7 +70,9 @@ This is where you will put your jsPsych code.
 
 **Importing jsPsych plugins**
 
-jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some jinja2 code
+jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some [jinja2](https://jinja.palletsprojects.com/en/2.11.x/) code that creates these links in your exp.html file. These files that contain these jsPsych plugins are stored in static files directory:
+
+    `static/jspsych`
 
 
 ### 2. expt_config.py
