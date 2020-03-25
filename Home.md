@@ -88,7 +88,7 @@ You will add your jsPsych code to run the experiment in the browser between the 
 
 
 ### 2. expt_config.py
-
+In this file you can define a function called get_data() to provide your javascript code with any experimental stimuli you might want to load. For example, maybe you will pass it words from a word-list file, or the ordering of your experimental conditions.
  
 
 
