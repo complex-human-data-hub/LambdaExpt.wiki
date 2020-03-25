@@ -72,7 +72,13 @@ This is where you will put your jsPsych code.
 
 jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some [jinja2](https://jinja.palletsprojects.com/en/2.11.x/) code that creates these links in your exp.html file. These files that contain these jsPsych plugins are stored in static files directory:
 
-    `static/jspsych`
+    `LambdaExpt/static/jspsych/plugins`
+
+If you need the jsPsych **html-keyboard-response** plugin, then you need to add it to the top of the templates/exp.html file: 
+
+    `<script src="{{url_for('static', filename='jspsych/plugins/jspsych-html-keyboard-response.js')}}" type="text/javascript"></script>`
+
+> NOTE: The code between the curly brackets is the jinja2 code. It is telling python to write the url for the **static** directory, and to add the filename 'jspsych/plugins/jspsych-html-keyboard-response.js' to that static directory, which will create the link: http://localhost:5000/static/jspsych/plugins/jspsych-html-keyboard-response.js
 
 
 ### 2. expt_config.py
