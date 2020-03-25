@@ -37,7 +37,7 @@ A virtual environment is just a copy of the Python 3 program and the files need 
 
 3. Install the extra python requirements (supporting code) that LambdaExpt needs. You can do this easily with Python's **pip** package installer. You should be in the LambdaExpt directory and have activated the python3 virtual environment (step 2 above). Then use **pip** to install the extra requirements:
 
-    `pip install -r requirements.txt` 
+        pip install -r requirements.txt
 
   
 ## Running an experiment on your computer
@@ -52,11 +52,11 @@ To run the demo (or any other experiment) locally do the following:
 
 2. Issue the following command to run the experiment locally:
 
-    FLASK_APP=experiment.py flask run
+        FLASK_APP=experiment.py flask run
 
 3. You should now be able to access you experiment using the browser on this URL:
 
-    [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
+        [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
 
 ## How to create your own experiment
 LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.com/en/1.1.x/quickstart/#quickstart) to create a server that can run your experiment both locally on your computer and online. That is, Flask will serve your html and javascript (jsPsych) code to your browser. That is why we use this flask command to run your experiment locally:
