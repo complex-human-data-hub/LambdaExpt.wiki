@@ -144,7 +144,11 @@ In config_expt.py we can add custom routes which are created using Flask's Bluep
             'debrief-long.html'
             )
 
-We would also need to add the file debrief-long.html to the templates directory. Similar to templates/exp.html, the debrief-long.html file you create can contain html, javascript and jinja2 code. 
+We would also need to add the file debrief-long.html to the templates directory. Similar to templates/exp.html, the templates/debrief-long.html file you create can contain html, javascript and jinja2 code. Now when participant are sent to:
+
+    http://localhost:5000/full-debrief
+
+The will be served the code contained in templates/debrief-long.html
 
 
 
