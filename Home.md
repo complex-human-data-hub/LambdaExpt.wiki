@@ -58,12 +58,20 @@ To run the demo (or any other experiment) locally do the following:
 
     [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
 
-
 ## How to create your own experiment
+LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.com/en/1.1.x/quickstart/#quickstart) to create a server that can run your experiment both locally on your computer and online. That is, Flask will serve your html and javascript (jsPsych) code to your browser. That is why we use this flask command to run your experiment locally:
+
+    `FLASK_APP=experiment.py flask run`
 
 There are two main files that you can edit to get your own experiment up and running. 
 
 #### templates/exp.html
+This is where you will put your jsPsych code. 
+
+**Importing jsPsych plugins**
+
+jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some jinja2 code
+
 
 #### expt_config.py
 
