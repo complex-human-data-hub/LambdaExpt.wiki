@@ -118,7 +118,21 @@ This **data** is passed as a dictionary to the "frontend" javascript code contai
         var expt_data = {{data|safe}};
 
 
+### Passing Parameters from the browser to the get_data() function. 
+Sometime it is convenient to pass some values in the URL to the backend python code. For example, you might want to assign participants to a particular condition. We can pass this value to get_data in the experimental URL:
 
+    http://localhost:5000/unique-expt?condition=A
+
+And then we can retrieve the *condition* variable from opts in get_data:
+
+    def get_data(opts):  
+        condition = opts.get('condition')  # A
+   
+
+### Static directory
+The static directory contains resources (files) such as images, audio files and jsPsych plugins. As mentioned above you can access these file from templates/exp.html using jinja2 `url_for` function. 
+
+    <script src="{{url_for('static', filename='images/logo.png')}}" type="text/javascript"></script>
  
 
 
