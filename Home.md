@@ -78,7 +78,15 @@ If you need the jsPsych **html-keyboard-response** plugin, then you need to add 
 
     `<script src="{{url_for('static', filename='jspsych/plugins/jspsych-html-keyboard-response.js')}}" type="text/javascript"></script>`
 
-> NOTE: The code between the curly brackets is the jinja2 code. It is telling python to write the url for the **static** directory, and to add the filename 'jspsych/plugins/jspsych-html-keyboard-response.js' to that static directory, which will create the link: http://localhost:5000/static/jspsych/plugins/jspsych-html-keyboard-response.js
+> NOTE: The code between the curly brackets ({{  ... }}) is the jinja2 code. It is telling python to write the url for the **static** directory, and to add the filename 'jspsych/plugins/jspsych-html-keyboard-response.js' to that static directory, which will create the link: http://localhost:5000/static/jspsych/plugins/jspsych-html-keyboard-response.js
+
+
+**jsPsych code**
+You will add your jsPsych code to run the experiment in the browser between the script tags in the templates/exp.html code:
+
+    `<script>`
+    `...`
+    `</script>`
 
 
 ### 2. expt_config.py
