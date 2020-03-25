@@ -14,11 +14,11 @@ To get the code running on your system will vary slight between different operat
 
     On Windows:
 
-    py -3 -m venv
+        py -3 -m venv
 
     On Mac or Linux:
 
-    python3 -m venv venv
+        python3 -m venv venv
 
 > NOTE: You will need to have Python3 installed to complete this step, [instructions here](https://realpython.com/installing-python/).
 
@@ -52,7 +52,7 @@ To run the demo (or any other experiment) locally do the following:
 
 2. Issue the following command to run the experiment locally:
 
-    `FLASK_APP=experiment.py flask run`
+    FLASK_APP=experiment.py flask run
 
 3. You should now be able to access you experiment using the browser on this URL:
 
@@ -61,7 +61,7 @@ To run the demo (or any other experiment) locally do the following:
 ## How to create your own experiment
 LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.com/en/1.1.x/quickstart/#quickstart) to create a server that can run your experiment both locally on your computer and online. That is, Flask will serve your html and javascript (jsPsych) code to your browser. That is why we use this flask command to run your experiment locally:
 
-    `FLASK_APP=experiment.py flask run`
+    FLASK_APP=experiment.py flask run
 
 There are two main files that you can edit to get your own experiment up and running. 
 
@@ -75,7 +75,7 @@ jsPsych uses various plugins to create items on your experiments timeline. You n
 
 If you need the jsPsych **html-keyboard-response** plugin, then you need to add it to the top of the templates/exp.html file: 
 
-`<script src="{{url_for('static', filename='jspsych/plugins/jspsych-html-keyboard-response.js')}}" type="text/javascript"></script>`
+    <script src="{{url_for('static', filename='jspsych/plugins/jspsych-html-keyboard-response.js')}}" type="text/javascript"></script>
 
 > NOTE: The code between the curly brackets ({{  ... }}) is the jinja2 code. It is telling python to write the url for the **static** directory, and to add the filename 'jspsych/plugins/jspsych-html-keyboard-response.js' to that static directory, which will create the link: http://localhost:5000/static/jspsych/plugins/jspsych-html-keyboard-response.js
 
@@ -83,7 +83,7 @@ If you need the jsPsych **html-keyboard-response** plugin, then you need to add 
 **jsPsych code**
 You will add your jsPsych code to run the experiment in the browser between the script tags in the templates/exp.html code:
 
-`<script> ... </script>`
+    <script> ... </script>
 
 
 
