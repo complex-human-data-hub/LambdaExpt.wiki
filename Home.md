@@ -65,7 +65,7 @@ LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.co
 
 There are two main files that you can edit to get your own experiment up and running. 
 
-#### templates/exp.html
+### templates/exp.html
 This is where you will put your jsPsych code. 
 
 **Importing jsPsych plugins**
@@ -73,7 +73,7 @@ This is where you will put your jsPsych code.
 jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some jinja2 code
 
 
-#### expt_config.py
+### expt_config.py
 
  
 
