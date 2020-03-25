@@ -71,7 +71,6 @@ This is where you will put your jsPsych code.
 **Importing jsPsych plugins**
 
 jsPsych uses various plugins to create items on your experiments timeline. You need to link this to your experiment. At the top of templates/exp.html you'll see some [jinja2](https://jinja.palletsprojects.com/en/2.11.x/) code that creates these links in your exp.html file. These files that contain these jsPsych plugins are stored in static files directory:
-
 `LambdaExpt/static/jspsych/plugins`
 
 If you need the jsPsych **html-keyboard-response** plugin, then you need to add it to the top of the templates/exp.html file: 
@@ -84,9 +83,8 @@ If you need the jsPsych **html-keyboard-response** plugin, then you need to add 
 **jsPsych code**
 You will add your jsPsych code to run the experiment in the browser between the script tags in the templates/exp.html code:
 
-`<script>`
-`...`
-`</script>`
+`<script> ... </script>`
+
 
 
 ### 2. expt_config.py
