@@ -80,16 +80,45 @@ If you need the jsPsych **html-keyboard-response** plugin, then you need to add 
 
 > NOTE: The code between the curly brackets ({{  ... }}) is the jinja2 code. It is telling python to write the url for the **static** directory, and to add the filename 'jspsych/plugins/jspsych-html-keyboard-response.js' to that static directory, which will create the link: http://localhost:5000/static/jspsych/plugins/jspsych-html-keyboard-response.js
 
-
 **jsPsych code**
-You will add your jsPsych code to run the experiment in the browser between the script tags in the templates/exp.html code:
 
-    <script> ... </script>
+Your jsPsych code will run the experiment in the browser. Add your jsPsych code between the script tags in the templates/exp.html code:
+
+    <script>
+    ... 
+    </script>
 
 
 
 ### 2. expt_config.py
-In this file you can define a function called get_data() to provide your javascript code with any experimental stimuli you might want to load. For example, maybe you will pass it words from a word-list file, or the ordering of your experimental conditions.
+In this file you can define a function called get_data() to provide your javascript code with any experimental stimuli you might want to load. For example, in the demo experiment's expt_config.py file the get_data function creates and returns two word lists for a recognition memory study. 
+
+    def get_data(opts):
+        # Setup experiment tasks
+        word_list = fetch_word_list()
+
+        #Set document order
+        study_document_order = list(range(3)) # 8 Documents (3 in lorem)
+        shuffle(study_document_order)
+
+        #Create Study List
+        study_list = get_word_list(word_list, study_list_length)
+        test_list = get_word_list(word_list, test_list_length, study_list)
+        return {
+            'study_list': study_list,
+            'test_list': test_list,
+            'study_document_order': study_document_order
+        }
+
+    
+
+This **data** is passed as a dictionary to the "frontend" javascript code contained in templates/exp.html. In templates/exp.html we initialise that data here:
+
+    <script>
+        var expt_data = {{data|safe}};
+
+
+
  
 
 
