@@ -59,5 +59,15 @@ To run the demo (or any other experiment) locally do the following:
     [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
 
 
+## How to create your own experiment
+
+There are two main files that you can edit to get your own experiment up and running. 
+
+#### templates/exp.html
+
+#### expt_config.py
+
+ 
+
 
 
