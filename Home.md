@@ -151,6 +151,17 @@ We would also need to add the file debrief-long.html to the templates directory.
 The will be served the code contained in templates/debrief-long.html
 
 
+### Automatic crediting of SONA experiments 
+It is possible to automatically credit participants for completing experiments. When creating an study in the SONA console, choose **Online External Study**:
+
+![Choose Online External Study when creating an online SONA study](https://static.mall-lab.com/static/images/sona-study.png)
+
+In the SONA study settings you need to:
+1. Select "Yes" to allow survey participants to be indentified by a random, unique ID code.
+2. Give the study URL with the %survey_code% template
+3. Select "Yes" to the Study URL Display question 
+
+![SONA Settings](https://static.mall-lab.com/static/images/sona-settings.png)
 
 
 
