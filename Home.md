@@ -161,7 +161,18 @@ In the SONA study settings you need to:
 2. Give the study URL with the %survey_code% template
 3. Select "Yes" to the Study URL Display question 
 
-![SONA Settings](https://static.mall-lab.com/static/images/sona-settings.png)
+![SONA Settings](![Serverside Completion URL location in SONA study](https://static.mall-lab.com/static/images/sona-serverside-url.png)
+
+![Server-side completion URL location in SONA Study ](https://static.mall-lab.com/static/images/sona-serverside-url.png)
+
+After you have created your SONA experiment you will need to add the server-side completion URL to config.py, make sure to replace XXXX with "{}". We will use pythons format command to insert the participants survey_code into this completion URL when the time comes to automatically credit their participation. 
+
+On the SONA study page you can find the server-side completion URL here: 
+
+![Server-side completion URL location in SONA Study ](https://static.mall-lab.com/static/images/sona-serverside-url.png)
+
+    In config.py:
+    https://unimelb.sona-systems.com/services/SonaAPI.svc/WebstudyCredit?experiment_id=837&credit_token=a8ee46b467434914831efb8f33276fd2&survey_code={}
 
 
 
