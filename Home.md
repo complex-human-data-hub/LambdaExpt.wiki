@@ -50,14 +50,24 @@ To run the demo (or any other experiment) locally do the following:
 
         FLASK_APP=experiment.py flask run
 
+   If this does not work, try:
+
+        python experiment.py
+
 3. You should now be able to access you experiment using the browser on this URL:
 
         [http://localhost:5000/unique-expt](http://localhost:5000/unique-expt)
+
+   On Mac you may need to use this URL in you browser:
+
+        [http://127.0.0.1:5000/unique-expt](http://127.0.0.1:5000/unique-expt)
 
 ## How to create your own experiment
 LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.com/en/1.1.x/quickstart/#quickstart) to create a server that can run your experiment both locally on your computer and online. That is, Flask will serve your html and javascript (jsPsych) code to your browser. That is why we use this flask command to run your experiment locally:
 
     FLASK_APP=experiment.py flask run
+
+NOTE: After making any changes to the files below you will need to restart the server. This can be done by pressing CTL-C to exit, and then running the code above again to restart the server.
 
 There are two main files that you can edit to get your own experiment up and running. 
 
