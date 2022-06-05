@@ -167,7 +167,7 @@ In the SONA study settings you need to:
 2. Give the study URL with the %survey_code% template
 3. Select "Yes" to the Study URL Display question 
 
-![SONA Settings](![Serverside Completion URL location in SONA study](https://static.mall-lab.com/static/images/sona-serverside-url.png)
+![SONA Settings](![Serverside Completion URL location in SONA study](https://static.mall-lab.com/static/images/sona-settings.png)
 
 ![Server-side completion URL location in SONA Study ](https://static.mall-lab.com/static/images/sona-serverside-url.png)
 
