@@ -67,7 +67,7 @@ LambdaExpt uses a python library called [Flask](https://flask.palletsprojects.co
 
     FLASK_APP=experiment.py flask run
 
-> NOTE: After making any changes to the files below you will need to restart the server. This can be done by pressing CTRL-C to exit, and then running the code above again to restart the server.
+> NOTE: After making any changes to the files below you will need to restart the server. This can be done by pressing CTRL-C to exit (Mac users may need to use "CTRL + ."), and then running the code above again to restart the server.
 
 There are two main files that you can edit to get your own experiment up and running. 
 
