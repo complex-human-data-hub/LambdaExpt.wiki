@@ -165,7 +165,7 @@ It is possible to automatically credit participants for completing experiments. 
 In the SONA study settings you need to:
 1. Select "Yes" to allow survey participants to be indentified by a random, unique ID code.
 2. Give the study URL with the %survey_code% template
-> NOTE: this is your experimental's REP URL (e.g., https://000037.mall-lab.com/rep-expt) plus the survey code parameter (i.e., survey_code=%SURVEY_CODE%). This makes the URL: https://000037.mall-lab.com/rep-expt?survey_code=%SURVEY_CODE% (where the %SURVEY_CODE% will replace by your participants actual survey code by SONA).
+> NOTE: this is your experimental's REP URL (e.g., https://000037.mall-lab.com/rep-expt) plus the survey code parameter (i.e., survey_code=%SURVEY_CODE%). This makes the URL: https://000037.mall-lab.com/rep-expt?survey_code=%SURVEY_CODE% (where the %SURVEY_CODE% text will be replaced by your participant's actual survey code by SONA).
 
 3. Select "Yes" to the Study URL Display question 
 
